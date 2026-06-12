@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><span>PORTFOLIO</span></a>
+        <ul class="nav-links">
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#project">Projects</a>
+            </li>
+            <li>
+                <a href="#contacts">Contacts</a>
+            </li>
+
+        </ul>
+       <div class="hamburger">≡</div>
+        <a href="https://github.com/dinesh-charlie" target="_blank" rel="noopener noreferrer" title="GitHub profile">
+        <button class="visit-btn"> Visit Github</button></a> 
+
+    </header>
+    
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="images/CHARLIE.jpeg" alt="">   
+            <div class="info-box">
+                <div class="text">
+                    <h3>Hi, I'm</h3>
+                    <h1>Dineshkumar</h1>
+                    <span> Full Stack Java Developer</span>
+                </div>
+                <div class="btn-group">
+                    <a href="files\Dineshkumar_R_CV_Profile.pdf" download="Dineshkumar_Resume.pdf">
+                   <div class="btn">⬇ Download CV</div></a>
+                    <a href="#contacts" title="Contact">
+                    <div class="btn">Contact</div>
+                    </a>
+                </div>
+                <div class="socials">
+                   <a href="https://github.com/dinesh-charlie" target="_blank" rel="noopener noreferrer" title="GitHub profile">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/in/dinesh-kumar-charlie" target="_blank" rel="noopener noreferrer" title="LinkedIn profile">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+             </section>
+            <section id="skills" class="skills">
+                <h2 class="section-title">Skills</h2>
+
+                <div class="skills-container">
+
+                    <!--frontend-->
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-items">
+                        <div class="skill-item">HTML</div>
+                        <div class="skill-item">CSS</div>
+                        <div class="skill-item">JavaScript</div>
+                    </div>
+                </div>
+                <!--Backend-->
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                    <div class="skill-item">Java</div>
+                    <div class="skill-item">Spring Boot</div>
+                    <div class="skill-item">REST API</div>
+                </div>
+                </div>
+                <!--DataBase-->
+                <div class="skill-category">
+                    <h3>DataBase</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">SQL</div>
+                    </div>
+                </div>
+                <!--Tools-->
+                <div class="skill-category">
+                <h3>Tools</h3>
+                <div class="skill-items">
+                    <div class="skill-item">Git</div>
+                    <div class="skill-item">GitHub</div>
+                    <div class="skill-item">VS Code</div>
+                    <div class="skill-item">Maven</div>
+                </div>
+                </div>
+                </div>
+           
+    </section>
+    <section id="project" class="project">
+        <h2 class="project-title">Project</h2>
+
+  <div class="wrapper">
+ 
+    <!-- ===== LEFT: Project Card ===== -->
+    <div class="project-card">
+ 
+      <!-- Mockup Preview -->
+      <div class="mockup-area">
+        <div class="mockup-top">
+ 
+          <!-- Left Panel: User App -->
+          <div class="mockup-left">
+            <div class="sos-circle">
+              <span class="sos-num">108</span>
+              <span class="sos-label">SOS</span>
+            </div>
+            <div class="press-btn">Press Emergency Button</div>
+            <div class="loc-row">
+              <div class="loc-dot"></div>
+              <span class="loc-title">Your Location</span>
+            </div>
+            <div class="loc-sub">Salem, Tamil Nadu</div>
+            <div class="loc-sub">11.664° N, 78.123° E</div>
+            <div class="map-box">
+              <span class="map-label">Live Location Map</span>
+              <span class="map-pin">📍</span>
+            </div>
+          </div>
+ 
+          <!-- Right Panel: Admin Dashboard -->
+          <div class="mockup-right">
+            <div class="stats-row">
+              <div class="stat-box dispatched">
+                <div class="stat-num red">0</div>
+                <div class="stat-lbl">DISPATCHED</div>
+              </div>
+              <div class="stat-box completed">
+                <div class="stat-num green">5</div>
+                <div class="stat-lbl">COMPLETED</div>
+              </div>
+            </div>
+            <div class="calls-heading">All Emergency Calls</div>
+ 
+            <div class="call-item">
+              <div class="call-info">
+                <div class="call-title">Call #1</div>
+                <div class="call-meta">+91 90000 00000 · OTHER</div>
+                <div class="call-meta">13.00°N · 3:19:09 PM</div>
+              </div>
+              <span class="badge-done">COMPLETED</span>
+            </div>
+ 
+            <div class="call-item">
+              <div class="call-info">
+                <div class="call-title">Call #2</div>
+                <div class="call-meta">+91 90000 00000 · OTHER</div>
+                <div class="call-meta">11.79°N · 3:30:32 PM</div>
+              </div>
+              <span class="badge-done">COMPLETED</span>
+            </div>
+ 
+            <div class="call-item">
+              <div class="call-info">
+                <div class="call-title">Call #3</div>
+                <div class="call-meta">+91 90000 00000 · OTHER</div>
+                <div class="call-meta">11.79°N · 4:14:27 PM</div>
+              </div>
+              <span class="badge-done">COMPLETED</span>
+            </div>
+          </div>
+ 
+        </div>
+      </div>
+ 
+      <!-- Project Info -->
+      <div class="proj-icon">
+        <i class="ti ti-ambulance"></i>
+      </div>
+      <h2 class="proj-title">Emergency_108</h2>
+      <p class="proj-desc">
+        Real-time Emergency call management system built with
+        Spring Boot, WebSocket, and MySQL.
+      </p>
+      <div class="tags">
+        <span class="tag">Java</span>
+        <span class="tag">React</span>
+        <span class="tag">Spring Boot</span>
+        <span class="tag">MySQL</span>
+      </div>
+      <div class="btn-row">
+         <a href="https://github.com/dinesh-charlie/Emergency_108" target="_blank" rel="noopener noreferrer">
+        <button class="btn-github">
+          <i class="ti ti-brand-github"></i> GitHub
+        </button>
+        </a>
+      </div>
+ 
+    </div>
+ 
+    <!-- ===== RIGHT: Explanation Panel ===== -->
+    <div class="explain-panel">
+ 
+      <!-- Header -->
+      <div class="exp-header">
+        <div class="exp-icon">
+          <i class="fa-solid fa-truck-medical"></i>
+        </div>
+        <div>
+          <h2 class="exp-title">Emergency_108</h2>
+          <p class="exp-sub">Real-time Call Dispatch System</p>
+        </div>
+      </div>
+ 
+      <!-- Overview -->
+      <div class="exp-section">
+        <p class="section-label">Project Overview</p>
+        <ul class="feature-list">
+          <li>
+            <span class="feat-dot"></span>
+            <span class="feat-text">User presses the emergency button and live location is captured automatically</span>
+          </li>
+          <li>
+            <span class="feat-dot"></span>
+            <span class="feat-text">WebSocket sends a real-time alert to the dispatcher — no page refresh needed</span>
+          </li>
+          <li>
+            <span class="feat-dot"></span>
+            <span class="feat-text">Admin dashboard tracks all active calls live with status updates</span>
+          </li>
+          <li>
+            <span class="feat-dot"></span>
+            <span class="feat-text">Call status flows: Pending → Dispatched → Completed automatically</span>
+          </li>
+        </ul>
+      </div>
+ 
+      <!-- Tech Stack -->
+      <div class="exp-section">
+        <p class="section-label">Tech Stack</p>
+        <div class="stack-row">
+          <span class="stack-pill pill-java">☕ Java</span>
+          <span class="stack-pill pill-react">⚛ React</span>
+          <span class="stack-pill pill-spring">🍃 Spring Boot</span>
+          <span class="stack-pill pill-ws">🔌 WebSocket</span>
+          <span class="stack-pill pill-mysql">🗄 MySQL</span>
+        </div>
+      </div>
+ 
+      <!-- How It Works -->
+      <div class="exp-section">
+        <p class="section-label">How It Works</p>
+        <div class="flow-box">
+          <div class="flow-step">
+            <div class="step-num">1</div>
+            <span class="step-text">User location detected → Emergency button pressed</span>
+          </div>
+          <div class="flow-step">
+            <div class="step-num">2</div>
+            <span class="step-text">Spring Boot REST API → Call saved to MySQL database</span>
+          </div>
+          <div class="flow-step">
+            <div class="step-num">3</div>
+            <span class="step-text">WebSocket broadcast → Admin dashboard updates in real-time</span>
+          </div>
+          <div class="flow-step">
+            <div class="step-num">4</div>
+            <span class="step-text">Ambulance dispatched → Status marked as Completed</span>
+          </div>
+        </div>
+      </div>
+ 
+    </div>
+    <!-- end explain-panel -->
+ 
+  </div>
+  <!-- end wrapper -->
+    </section>
+    <section id="contacts" class="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                 <i class="fa-solid fa-envelope"></i>
+                 <p>dineshkumarraju@05gmail.com</p>   
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>+91 8220242326</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>Salem,Tamilnadu</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name"/>
+                <input type="email" placeholder="Your Email Id"/>
+                <textarea placeholder="Your Message" rows="5"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
